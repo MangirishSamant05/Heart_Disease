@@ -59,16 +59,3 @@ Given a set of medical features (e.g., age, cholesterol, chest pain type, etc.),
 - **ROC Curve**
 
 ---
-
-## 🔬 Model Performance
-
-Best performing model: _(To be updated based on experimentation)_
-
----
-
-## 🚀 How to Run
-
-1. Clone the repo:
-   ```bash
-   git clone git@github.com:sarthakPatil96K/Heart-Disease-Prediction.git
-   cd Heart-Disease-Prediction
